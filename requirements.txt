@@ -19,4 +19,5 @@ torch
 sentence-transformers
 transformers
 langchain-text-splitters
+docarray
 faiss-cpu
